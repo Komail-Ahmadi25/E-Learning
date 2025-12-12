@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+@layer components {
+    .bg-slateGray {
+        --tw-bg-opacity: 1;
+        background-color: rgb(246 250 255/var(--tw-bg-opacity));
+
+    }
+
+}
