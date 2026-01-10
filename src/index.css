@@ -1,11 +1,37 @@
 @import "tailwindcss";
-@import 'bootstrap/dist/css/bootstrap.min.css';
+@import "bootstrap/dist/css/bootstrap.min.css";
 
-@layer components {
-    .bg-slateGray {
-        --tw-bg-opacity: 1;
-        background-color: rgb(246 250 255/var(--tw-bg-opacity));
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Space Grotesk", sans-serif;
+  background: #0a0a0a;
+  color: #f3f4f6;
+}
 
+@layer utilities {
+  @keyframes blink {
+    0%,
+    100% {
+      opacity: 1;
     }
-
+    50% {
+      opacity: 0;
+    }
+  }
+  .animate-blink {
+    animation: blink 0.8s step-end infinite;
+  }
+  @keyframes loading {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(250%);
+    }
+  }
+  .animate-loading-bar {
+    animation: loading 0.8s ease infinite;
+  }
 }
